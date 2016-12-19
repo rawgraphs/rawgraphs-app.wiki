@@ -1,7 +1,6 @@
+Todo: 
 
-Todo
-
-[] Add screenshots, descriptions, and required parameters for each of these chart types.
+[] Add screenshots, descriptions, and required parameters (scalar, categorical, cluster labels, etc) for each of these chart types. Use matrix view to easily show what charts are available, given your dataset. Available charts are in the app description when on the "chartmaker" page.
 
 ## List of All Charts:
 
