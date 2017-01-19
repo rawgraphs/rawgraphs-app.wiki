@@ -1,6 +1,6 @@
 In [v1.2.0](v1.2.0) RAWGraphs is able to parse strings as dates. It supports most of the ISO8601 standards, in the table below are listed the supported and not supported date format.
 
-To any supported format, you can specify time adding it at the end using the `hh:mm:ss` format.
+For any supported format, you can specify time adding it at the end using the `hh:mm:ss` format.
 
 If you have any suggestion about date formats you would like to see in RAW, just let us know!
 
