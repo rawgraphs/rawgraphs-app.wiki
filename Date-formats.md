@@ -1,9 +1,9 @@
 In [v1.2.0](v1.2.0) RAWGraphs is able to parse strings as dates. Below the list of supported and not supported date format.
+To any supporte format, you can specify time adding it at the end using the `hh:mm:ss` format.
  If you have any suggestion about date formats you would like to see in RAW, just let us know!
 
  Supported | Examples 
 :-------|:--------
- | Wed May 21 00:00:00 EDT 2008
 MM DD YYYY | 05 16 2014 
 MM-DD- YYYY | 02-16- 2014 
 YYYY-MM- DD | 2014-02- 16
