@@ -16,11 +16,11 @@ D MMM YYYY | 9 Feb 2014
 DD MMMM YYYY | 16 February 2014
 D MMMM YYYY | 9 February 2014
 MMM YYYY | Feb 2014
-MMMM YYYY | Febraury 2014
+MMMM YYYY | February 2014
 MMM-YYYY | Feb-2014
-MMMM-YYYY | Febraury-2014
+MMMM-YYYY | February-2014
 MMM/YYYY | Feb/2014
-MMMM/YYYY | Febraury/2014
+MMMM/YYYY | February/2014
 
 Not supported | Examples 
 :-------|:--------
