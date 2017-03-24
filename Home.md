@@ -7,7 +7,7 @@ Knowing the need of working with sensitive information, the data uploaded to **R
 
 **RAW** is also highly customizable and extensible, accepting new custom charts defined by users. For more information about how to add or edit charts, see the [[Developer Guide]]. For a complete documentation see [[API Reference]].
 
-##Resources
+## Resources
 
 * [[FAQs]]
 * [[Tutorials]]
@@ -15,7 +15,7 @@ Knowing the need of working with sensitive information, the data uploaded to **R
 * [[API Reference]] 
 
 
-##Installation
+## Installation
 If you want to run your instance of Raw locally on your machine, be sure you have the following requirements installed.
 
 ###Requirements
