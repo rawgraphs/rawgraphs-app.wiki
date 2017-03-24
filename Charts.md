@@ -35,11 +35,11 @@ The draw function will be called any time the users change an option value. **Th
 In order to include all the styles within the SVG code and allow the users to export exactly what they are looking at in RAW, **CSS styles cannot be used.** Every style or attribute declaration has to be explicitly defined in the draw function (i.e. through [.style](https://github.com/mbostock/d3/wiki/Selections#style) or [.attr](https://github.com/mbostock/d3/wiki/Selections#attr) D3's operators).
 
   	  
-##Chart Options (GUI elements)
+## Chart Options (GUI elements)
 
 Chart options allow to bind chart variables to interface elements, allowing the user to control them. For each option, RAW constructs an adeguate interface element. RAW allows to create only certain types of option. Currently, the following types are available: number, checkbox, list and color. Each of this type of option provides specific methods (see below), however a set of methods are available to all the types.
 
-###General methods (available to all the types of Options)
+### General methods (available to all the types of Options)
 
 
 option.**title**([*text*])
@@ -62,7 +62,7 @@ option.**reset**()
 
 Resets the option to its *defaultValue*.
 
-###Number
+### Number
 
 Numbers bind numeric values to numeric INPUT elements.  
 
@@ -78,7 +78,7 @@ number.**fitToWidth**([*boolean*])
 
 If *boolean* is specified, enables or disables the possibility to set the value of this option equal to the width of the avialble space in the browser. This can be useful to provide the user the possibility to set the width of the visualization to occupy all the available horizontal space. If *boolean* is not specified, returns the current value. By default this feature is disabled.
 
-###Checkbox
+### Checkbox
 
 Checkboxes bind boolean values to CHECKBOX elements.
 
@@ -90,7 +90,7 @@ Constructs a checkbox option.
 
 Returns the boolean value bound to this option.
 
-###List
+### List
 
 Lists bind values to SELECT elements. The user could choose one of the values through a dropdown menu.
 
@@ -107,8 +107,8 @@ list.**values**([*array*])
 If *array* is specified, sets the array of possible values to the specified array. If *array* is not specified, returns the list of possible values.
 
 
-###Color
-
+### Color
+ 
 Colors bind color scales to color picker elements. Users can choose both the type of scale they want to use (e.g. ordinal, linear, ...) and the colors for the single values of the scale.
 
 chart.**color**()
