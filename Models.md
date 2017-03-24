@@ -64,7 +64,7 @@ dimension.**clear**()
 
 Reset the value of the dimension, by clearing its value.
 
-##Built-in Models
+## Built-in Models
 
 Since most of the layouts share the same structures, RAW comes with some built-in models, ready to be used in new charts. While it is possible to modify these models (like any other model), by changing both their dimensions and their map function, they are meant to be used as they are.
 
@@ -86,7 +86,7 @@ var chart = raw.chart()
 
 **Important!** Be aware that removing the dimensions will not change their behavior within the map function but it will simply set their value to *null* and remove them from the GUI.
 		
-###Points
+### Points
 
 This model creates an array of points. Each point is an object with two coordinates (`x` and `y`) and three basic properties (`size`, `label` and `color`). This model is useful when the chart needs to work with points within a Carthesian coordinate system (e.g. Scatter Plots or Voronoi Tessellations).
 
@@ -115,9 +115,9 @@ Controls the color of the points. It can be associated to a single column, of an
 
 Controls the label of the points. It can be associated to one or more columns, of any type.
 
-####Example
+#### Example
 
-######Input
+###### Input
 
 	Movie,Genre,Production Budget,Total Domestic Box Office,Rating IMDB
 	Avatar,Action,425000000,760507625,"8,0"
@@ -126,7 +126,7 @@ Controls the label of the points. It can be associated to one or more columns, o
 	Iron Man 3,Action,200000000,396702239,"7,6"
 	...
 
-######Dimensions
+###### Dimensions
 
 "Production Budget" as *x*  
 "Total Domestic Box Office" as *y*  
@@ -134,7 +134,7 @@ Controls the label of the points. It can be associated to one or more columns, o
 "Movie" as *label*
 
 
-######Output
+###### Output
 
 ```javascript
 [
@@ -146,7 +146,7 @@ Controls the label of the points. It can be associated to one or more columns, o
 ]
 ```
 
-###Tree
+### Tree
 
 The tree model allows the construction of trees (or hierarchies) data structures. This model can be used for those charts that operates with nested structures (e.g. Treemaps, Circle Packings, Dendrograms). The structure is constructed by defining the sequence of properties to be nested through the `hierarchy` dimension. Each leaf of the tree can than have a `size` a `color` and a `label` property. Moreover, for each branch and leaf of the tree it is possible to retrieve the corresponding level of nesting, through the `class` property.
 
@@ -172,9 +172,9 @@ Controls the color of the leaves. It can be associated to a single column, of an
 
 Controls the label of the leaves. It can be associated to one or more columns, of any type.
 
-####Example
+#### Example
 
-######Input
+###### Input
 
 	Movie,Genre,Production Budget,Total Domestic Box Office,Rating IMDB
 	Avatar,Action,425000000,760507625,"8,0"
@@ -183,14 +183,14 @@ Controls the label of the leaves. It can be associated to one or more columns, o
 	Ghostbusters,Comedy,30000000,238632124,"7,8"
 	...
 
-######Dimensions
+###### Dimensions
 
 "Genre", "Movie" as *steps*  
 "Production Budget" as *size*  
 "Genre" as *color*
 "Movie" as *label*
 
-######Output
+###### Output
 
 ```javascript
 {
@@ -229,7 +229,7 @@ Controls the label of the leaves. It can be associated to one or more columns, o
 }
 ```
 
-###Graph
+### Graph
 
 This model constructs a graph structure. It can be used for charts that works with node-link inputs (e.g. Sankey/Alluvial Diagrams, Force Directed Graphs). The nodes and the links are defined through the *steps*  dimension: nodes are created for each single value in the columns, while links are constructed through the [Carthesian product](http://en.wikipedia.org/wiki/Cartesian_product) between each dimension and the next one.
 
@@ -248,9 +248,9 @@ Controls the size of the links. It can be associated to two or more columns, of 
 Controls the size of the links. It can be associated only to a single *Number* columns.  
 
 
-####Example
+#### Example
 
-######Input
+###### Input
 
 	Movie,Genre,Production Budget,Total Domestic Box Office,Rating IMDB
 	Avatar,Action,425000000,760507625,"8,0"
@@ -259,11 +259,11 @@ Controls the size of the links. It can be associated only to a single *Number* c
 	Iron Man 3,Action,200000000,396702239,"7,6"
 	...
 
-######Dimensions
+###### Dimensions
 
 "Genre", "Movie" as *steps*  
 
-######Output Example
+###### Output Example
 
 ```javascript
 {
