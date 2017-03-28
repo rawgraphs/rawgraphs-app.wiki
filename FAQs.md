@@ -14,10 +14,6 @@ See the [sample datasets](https://github.com/densitydesign/raw/tree/master/data)
 
 We do not currently support JSON or XML format. Sorry about that.
 
-###Why can't I find pie charts, histograms or line charts on RAW?
-
-Well, we focus on those layouts you can not (easily) create with other tools. However, if you REALLY want pie charts, you can visit this [link](http://lmgtfy.com/?q=how+to+do+pie+charts+in+illustrator).
-
 ###RAW says there is something wrong with my data
 
 There can be many reasons why RAW cannot parse your data. However, most of the time, the problem is related to a mismatch between the delimiters in your header (first row) and the other lines. In general, copying and pasting data from your spreadsheet software is the best way to have clean data. If the error is related to a specific line, please check that line and be sure everything is fine.
