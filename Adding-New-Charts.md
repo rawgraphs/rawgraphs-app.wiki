@@ -2,7 +2,7 @@ Differently from other great projects out there, RAW does not come with a strict
 
 RAW comes with APIs to create and edit charts. Please, refer to the [[API Reference]] for a complete description of all the methods available. Basically, there are two main objects in RAW: [[Models]] and [[Charts]]. Models create the data structure needed by charts, while Charts contain the code to draw the visualization. As a best practice and in order to easily modify them, both the model and the chart should be written within the same script file. Let's see how, through a simple concrete example.
 
-##Getting started
+## Getting started
 
 If you have not done this yet, please clone the RAW repository on your machine and follow the [instructions](https://github.com/densitydesign/raw#installation) to install dependencies and run it. You can now work on your local version and test new charts. **If you would like to see your chart in the official release of RAW, please contact us or send us a pull request!**
 
@@ -20,7 +20,7 @@ While it is not strictly necessary, **it is always better to wrap the whole char
 })();
 ```
 
-##Creating the Model
+## Creating the Model
 
 The first step to add a new chart in RAW is defining which model the chart should use for the data. This is due to the fact that RAW works with tabular data, while many D3 layouts requires specific data structures (e.g. [hierarchies for Bubble Charts](http://bl.ocks.org/mbostock/4063269#flare.json) or [nodes-links for Force-directed Graphs](http://bl.ocks.org/mbostock/4062045#miserables.json)). It becomes necessary then to transform the data records into the appropriate structure our chart works with. In this way users will be able to specify which columns they want to use - and how they want to use them - to construct the appropriate data structure.
 
@@ -34,7 +34,7 @@ Let's use a concrete example. We want to create a simple scatter plot chart to d
 ]
 ```
 
-###Defining Model Dimensions
+### Defining Model Dimensions
 
 We need to define a new model that allows the creation of the points array, starting from the data set. First of all, we need to construct the model:
 
@@ -81,7 +81,7 @@ var y = model.dimension()
     .types(Number);
 ```
 
-###Map Function
+### Map Function
 
 Now that we have defined the dimensions of our model, we need to define the actual function to transform the data into the objects we want. We define this transformation within model's `map` function:
 
@@ -123,7 +123,7 @@ model.map(function (data){
 })
 ```
 
-##The Chart
+## The Chart
 
 Once we have defined the Model, we can move on to the Chart. The first step is to construct a new chart:
 
@@ -143,7 +143,7 @@ chart.title("Simple scatter plot")
 ```
 The next step is to define some options we want the users to control through the user interface.
 
-###Defining Chart Options, or Letting Users Customize the Visualization
+### Defining Chart Options, or Letting Users Customize the Visualization
 
 Similarly to the [dimensions in the model,](https://github.com/densitydesign/raw/wiki/Adding-New-Charts#defining-model-dimensions) options define those variables that we want to expose to the users to allow them to customize the visualization. But instead of controlling data transformation, chart options control visual properties of the chart (e.g. width, height, radius, paddings, colors, ...). Any time we want to let the user control one of these aspect we can create an option. Similarly to dimensions, RAW will create an appropriate GUI element to let the user control that property.
 
@@ -193,7 +193,7 @@ var margin = chart.number()
     .defaultValue(10)
 ```	
 
-###Drawing Function
+### Drawing Function
 
 Finally, we need to define the chart, using the `draw` function. This function is called passing two arguments: the *selection* and the *data*. The *selection* represents the svg element (as a common [D3 selection](https://github.com/mbostock/d3/wiki/Selections#selecting-elements)) where the visualization will appear in RAW, while the *data* is the data structure resulting from running the model on the original records:
 
