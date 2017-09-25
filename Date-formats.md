@@ -21,6 +21,7 @@ MMM-YYYY | Feb-2014
 MMMM-YYYY | February-2014
 MMM/YYYY | Feb/2014
 MMMM/YYYY | February/2014
+YYYY-MM | 2014-01
 
 Not supported | Examples 
 :-------|:--------
