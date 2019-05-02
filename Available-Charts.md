@@ -30,6 +30,6 @@ Todo:
 
 ## Format your data for each visualization type
 
-- [Hierarchy](#)
+- [Hierarchy](https://github.com/densitydesign/raw/wiki/Hierarchical--Data-Format)
 - Time chunks
 - etc
