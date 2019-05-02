@@ -4,19 +4,32 @@ Todo:
 
 ## List of All Charts:
 
-1. Alluvial Diagram 
-2. Bump Chart
-3. Circle packing
-4. Circular Dendrogram
-5. Cluster Dendrogram
-6. Clustered Force Layout
-7. Convex Hull
-8. Delaunay Triangulation
-9. Hexagonal Binning
-10. Parallel Coordinates
-11. Reingold-Tilford Tree
-12. Scatter Plot
-13. Small Multiples (Area)
-14. Stream Graph
-15. Treemap
-16. Voronoi Map
+| n | Name | Type | 
+|---|---|---|
+| 1 |  Convex Hull | Dispersion |
+| 2 |  Contour Plot | Dispersion |
+| 3 |  Hexagonal Binning | Dispersion |
+| 4 |  Scatter Plot | Dispersion |
+| 5 |  Voronoi Tessellation | Dispersion |
+| 6 |  Beeswarm Plot | Distribution |
+| 7 |  Box Plot | Distribution |
+| 8 |  Cluster Dendrogram | Hierarchy |
+| 9 |  Circle packing | Hierarchy (weighted) |
+| 10 |  Circular Dendrogram | Hierarchy (weighted) |
+| 11 |  Sunburst | Hierarchy (weighted) |
+| 12 |  Treemap | Hierarchy (weighted) |
+| 13 |  Alluvial Diagram  | Multi Categorical |
+| 14 |  Parallel Coordinates  | Multivariate |
+| 15 |  Bar chart | other |
+| 16 |  Pie chart | other |
+| 17 |  Gantt Chart | Time chunks |
+| 18 |  Area graph (Multiples) | Time series |
+| 19 |  Bump Chart | Time series |
+| 20 |  Horizon Graph | Time series |
+| 21 |  Stream Graph | Time series |
+
+## Format your data for each visualization type
+
+- [Hierarchy](#)
+- Time chunks
+- etc
